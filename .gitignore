@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+backend/.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Models (HuggingFace cache)
+.cache/
+backend/models/*.pkl
+backend/models/*.h5
+backend/models/*.pt
+
+# Training artifacts
+backend/dataset_sample.csv
+
+# Presentations and Documentation
+*.ppt
+*.pptx
+*.pdf
+*.doc
+*.docx
+presentations/
+docs/presentations/

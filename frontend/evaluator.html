@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Answer Quality Evaluator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 AI Answer Quality Evaluator</h1>
+            <p>Intelligent evaluation based on concept coverage, depth, keywords & logical flow</p>
+        </header>
+
+        <div class="form-container">
+            <div class="form-group subject-group">
+                <label for="subject">
+                    <span class="label-icon">📚</span>
+                    Subject / Category
+                </label>
+                <div class="select-wrapper">
+                    <select id="subject" class="subject-select">
+                        <option value="General">🌐 General</option>
+                        <option value="Science">🔬 Science</option>
+                        <option value="Mathematics">🔢 Mathematics</option>
+                        <option value="Physics">⚛️ Physics</option>
+                        <option value="Chemistry">🧪 Chemistry</option>
+                        <option value="Biology">🧬 Biology</option>
+                        <option value="Computer Science">💻 Computer Science</option>
+                        <option value="Programming">👨‍💻 Programming</option>
+                        <option value="History">📜 History</option>
+                        <option value="Geography">🌍 Geography</option>
+                        <option value="English">📖 English</option>
+                        <option value="Literature">✍️ Literature</option>
+                        <option value="Economics">💰 Economics</option>
+                        <option value="Business Studies">📊 Business Studies</option>
+                        <option value="Psychology">🧠 Psychology</option>
+                        <option value="Philosophy">🤔 Philosophy</option>
+                    </select>
+                    <div class="select-arrow">
+                        <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
+                            <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="question">Question</label>
+                <textarea id="question" rows="3" placeholder="Enter the question..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="referenceAnswer">Reference Answer (Model Answer)</label>
+                <textarea id="referenceAnswer" rows="4" placeholder="Enter the ideal/reference answer..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="studentAnswer">Student's Answer</label>
+                <textarea id="studentAnswer" rows="4" placeholder="Enter student's answer to evaluate..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="maxMarks">Maximum Marks</label>
+                <input type="number" id="maxMarks" value="10" min="1" max="100">
+            </div>
+
+            <button id="evaluateBtn" class="btn-primary">✨ Evaluate Answer</button>
+
+            <div id="error" class="error hidden"></div>
+            <div id="loading" class="loading hidden">🔄 Evaluating...</div>
+        </div>
+
+        <div id="results" class="results hidden">
+            <div class="results-header">
+                <h2>Evaluation Results</h2>
+                <span id="aiUsed" class="ai-badge"></span>
+            </div>
+
+            <div class="score-cards">
+                <div class="score-card">
+                    <p class="score-label">Score</p>
+                    <p id="scoreValue" class="score-value"></p>
+                </div>
+                <div class="score-card">
+                    <p class="score-label">Percentage</p>
+                    <p id="percentageValue" class="score-value"></p>
+                </div>
+                <div class="score-card">
+                    <p class="score-label">Grade</p>
+                    <p id="gradeValue" class="score-value"></p>
+                </div>
+            </div>
+
+            <div class="breakdown">
+                <h3>Score Breakdown</h3>
+                <div id="breakdownItems"></div>
+            </div>
+
+            <div class="feedback">
+                <h3>📝 Feedback</h3>
+                <p id="feedbackText"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
