@@ -30,6 +30,10 @@ backend/models/*.pt
 # Training artifacts
 backend/dataset_sample.csv
 
+# Large datasets (too big for GitHub)
+backend/ASAP2_train_sourcetexts.csv
+*.csv
+
 # Presentations and Documentation
 *.ppt
 *.pptx
