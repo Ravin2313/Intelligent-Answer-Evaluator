@@ -792,17 +792,21 @@ Contributions are welcome! Please follow these steps:
 4. Push to branch (`git push origin feature/AmazingFeature`)
 5. Open Pull Request
 
+**Repository**: https://github.com/Ravin2313/Intelligent-Answer-Evaluator
+
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2024 Ravin2313
 
 ---
 
 ## 👥 Authors
 
-- **Your Name** - Initial work
+- **Ravin2313** - [@Ravin2313](https://github.com/Ravin2313)
 
 ---
 
@@ -811,6 +815,7 @@ This project is licensed under the MIT License.
 - Google Gemini API for AI-powered feedback
 - Sentence Transformers for semantic similarity
 - FastAPI for the excellent web framework
+- ASAP2 dataset by Hewlett Foundation
 - All contributors and testers
 
 ---
@@ -818,8 +823,8 @@ This project is licensed under the MIT License.
 ## 📞 Support
 
 For issues and questions:
-- Open an issue on GitHub
-- Email: your.email@example.com
+- Open an issue on [GitHub](https://github.com/Ravin2313/Intelligent-Answer-Evaluator/issues)
+- Email: ravindrashriwas2313@gmail.com
 
 ---
 
